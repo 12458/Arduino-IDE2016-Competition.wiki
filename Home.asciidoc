@@ -13,6 +13,7 @@ Abandoned features
 6 > Turn Relay channel 2 OFF
 7 > Turn Relay channel 3 ON
 8 > Turn Relay channel 3 OFF
+-------------------------
 Serial Commands
 -------------------
 Base --> Wireless
